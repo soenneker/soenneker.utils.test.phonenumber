@@ -48,6 +48,6 @@
         <PackageReference Include="Soenneker.Utils.Random" Version="11.0.153" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="libphonenumber-csharp" Version="9.0.44" />
+        <PackageReference Include="libphonenumber-csharp" Version="9.0.45" />
     </ItemGroup>
 </Project>
