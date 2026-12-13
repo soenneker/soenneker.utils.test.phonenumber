@@ -48,6 +48,7 @@ public static class TestPhoneNumberUtil
         int prefix = RandomUtil.Next(100, 1000);    // 3 digits
         int lineNumber = RandomUtil.Next(1000, 10000); // 4 digits
 
-        return $"{areaCode}{prefix}{lineNumber}";
+        long number = (areaCode * 1000L + prefix) * 10000 + lineNumber;
+        return number.ToString(System.Globalization.CultureInfo.InvariantCulture);
     }
 }
